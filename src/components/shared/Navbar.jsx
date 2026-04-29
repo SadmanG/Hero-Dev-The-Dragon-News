@@ -19,7 +19,7 @@ const Navbar = () => {
             </ul>
             {isPending ? (<span className="loading loading-spinner loading-lg"></span>) : user ? (<div className='flex items-center gap-2'>
                 <h2>Hello, {user.name}</h2>
-                <Image src={userAvatar} alt="User Avatar" width={60} height={60}></Image>
+                <Image src={user.image || userAvatar} alt="User Avatar" width={60} height={60}></Image>
                 <button className='btn mr-4 bg-red-500 text-white' onClick={async() => await authClient.signOut()}>Logout</button>
             </div>) :
             (<Link href={'/login'}><button className='btn mr-4 bg-green-500 text-white'>Login</button></Link>)}

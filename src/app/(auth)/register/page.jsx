@@ -36,7 +36,7 @@ const RegisterPage = () => {
             alert(error.message);
         }
         if (res) {
-            alert("SignUp was Successful!")
+            alert("SignUp was Successful!");
         }
     }
 
